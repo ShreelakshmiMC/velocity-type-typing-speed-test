@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VelocityType - Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="">
+    <div id="app" class="app-container">
+        <div class="header">
+            <h1>VelocityType</h1>
+            <p>Test your speed and accuracy. Click the text area to begin!</p>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat-item">
+                <span id="wpm-display" class="stat-value">0</span>
+                <span class="stat-label">WPM</span>
+            </div>
+            <div class="stat-item">
+                <span id="timer-display" class="stat-value">60s</span>
+                <span class="stat-label">Time Left</span>
+            </div>
+            <div class="stat-item">
+                <span id="accuracy-display" class="stat-value">0%</span>
+                <span class="stat-label">Accuracy</span>
+            </div>
+        </div>
+
+        <div id="text-container" class="text-display" tabindex="0">
+            <span class="text-gray-500">Loading test text...</span>
+        </div>
+
+        <input type="text" id="typing-input" autocomplete="off" autofocus>
+
+        <div class="controls">
+            <button id="start-restart-btn" class="control-btn">
+                Start Test (60 Seconds)
+            </button>
+        </div>
+
+        <div id="message-box" class="hidden">
+            <p id="message-text"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
